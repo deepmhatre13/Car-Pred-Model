@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+venv/
+backend/venv
+.env
+
+# Build outputs
+dist/
+build/
+dist-ssr/
+*.local
+*.pyc
+__pycache__/
+
+# Django-specific
+db.sqlite3
+*.sqlite3
+/media/
+/staticfiles/
+/migrations/
+
+# VS Code & JetBrains IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# React Vite cache
+.cache/
